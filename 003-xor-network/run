@@ -1,0 +1,25 @@
+#!/bin/sh
+# Simple wrapper to build and run the tutorial
+
+# Build with xcodebuild
+echo "Building..."
+xcodebuild -scheme XORNetwork -configuration Release -destination 'platform=macOS,arch=arm64' > /dev/null 2>&1
+
+if [ $? -ne 0 ]; then
+    echo "Build failed. Run with verbose output:"
+    echo "xcodebuild -scheme XORNetwork -configuration Release -destination 'platform=macOS,arch=arm64'"
+    exit 1
+fi
+
+# Find and run the binary
+BINARY=$(find ~/Library/Developer/Xcode/DerivedData/003-xor-network-*/Build/Products/Release -name "XORNetwork" -type f -perm +111 2>/dev/null | grep -v "dSYM" | head -1)
+
+if [ -z "$BINARY" ]; then
+    echo "Could not find built binary"
+    exit 1
+fi
+
+BUILD_DIR=$(dirname "$BINARY")
+
+export DYLD_FRAMEWORK_PATH=$BUILD_DIR/PackageFrameworks:$BUILD_DIR
+exec "$BINARY" "$@"

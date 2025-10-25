@@ -1,0 +1,58 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftmlx}/001-tensor-basics",
+            "name": "Debug TensorBasics (001-tensor-basics)",
+            "program": "${workspaceFolder:swiftmlx}/001-tensor-basics/.build/debug/TensorBasics",
+            "preLaunchTask": "swift: Build Debug TensorBasics (001-tensor-basics)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftmlx}/001-tensor-basics",
+            "name": "Release TensorBasics (001-tensor-basics)",
+            "program": "${workspaceFolder:swiftmlx}/001-tensor-basics/.build/release/TensorBasics",
+            "preLaunchTask": "swift: Build Release TensorBasics (001-tensor-basics)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftmlx}/002-linear-regression",
+            "name": "Debug LinearRegression (002-linear-regression)",
+            "program": "${workspaceFolder:swiftmlx}/002-linear-regression/.build/debug/LinearRegression",
+            "preLaunchTask": "swift: Build Debug LinearRegression (002-linear-regression)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftmlx}/002-linear-regression",
+            "name": "Release LinearRegression (002-linear-regression)",
+            "program": "${workspaceFolder:swiftmlx}/002-linear-regression/.build/release/LinearRegression",
+            "preLaunchTask": "swift: Build Release LinearRegression (002-linear-regression)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftmlx}/003-xor-network",
+            "name": "Debug XORNetwork (003-xor-network)",
+            "program": "${workspaceFolder:swiftmlx}/003-xor-network/.build/debug/XORNetwork",
+            "preLaunchTask": "swift: Build Debug XORNetwork (003-xor-network)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftmlx}/003-xor-network",
+            "name": "Release XORNetwork (003-xor-network)",
+            "program": "${workspaceFolder:swiftmlx}/003-xor-network/.build/release/XORNetwork",
+            "preLaunchTask": "swift: Build Release XORNetwork (003-xor-network)"
+        }
+    ]
+}
